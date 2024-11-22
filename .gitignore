@@ -27,7 +27,6 @@ go.sum
 *.iml
 
 # VS Code
-.vscode/
 
 # MacOS files
 .DS_Store
@@ -35,4 +34,5 @@ go.sum
 # Windows files
 Thumbs.db
 desktop.ini
-.env
+config.bat
+node_modules
